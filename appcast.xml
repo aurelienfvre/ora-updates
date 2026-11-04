@@ -6,15 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://github.com/aurelienfvre/ora-updates</link>
     <description>Signed Ora browser updates for macOS.</description>
     <item>
-      <title>Ora 0.2.35</title>
-      <pubDate>Wed, 28 Oct 2026 10:58:23 GMT</pubDate>
-      <sparkle:version>38</sparkle:version>
-      <sparkle:shortVersionString>0.2.35</sparkle:shortVersionString>
+      <title>Ora 0.2.36</title>
+      <pubDate>Wed, 04 Nov 2026 08:48:40 GMT</pubDate>
+      <sparkle:version>39</sparkle:version>
+      <sparkle:shortVersionString>0.2.36</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/aurelienfvre/ora-updates/releases/download/ora-v0.2.35/Ora-0.2.35-macOS-arm64.zip" length="193312664" type="application/octet-stream" sparkle:edSignature="qe1IqcQSD603OcSnDlXXEgTpA2AyuXahiuFyiY5PLhtqXVDLx35moyaVvf6604rVS1Uwf0AJIlTmo8GDHtaXAQ=="></enclosure>
+      <enclosure url="https://github.com/aurelienfvre/ora-updates/releases/download/ora-v0.2.36/Ora-0.2.36-macOS-arm64.zip" length="193315807" type="application/octet-stream" sparkle:edSignature="tyqSlXA6amNKM/+2QokieBTwoAplX8BN33aGYoIEjrczytXF7mEBbDVSWiwAFVA+kxktFTjMgGgYhugghKLHCg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ZDLrjperJTXKAAklfMaBZC/dXjqrkhIsXxlYx8lj0OHvGvqEfcp/cfq36izJD5krQPUULVLFDR29Lpn5PiT/Aw==
+edSignature: qAhDur+9YfM+VyuDZCevhgBkLRobVKrTS0gRyl0PW7Ead4x1TFgyBYjz7JWvfyfQmoVcFC8Hazbn9rTLa2ZmAg==
 length: 1166
 -->
